@@ -132,7 +132,7 @@ Na tieto vykonávacie predpisy odkazujú viaceré ustanovenia zákona – najmä
 
 > Zrušuje sa zákon Národnej rady Slovenskej republiky č. 199/1994 Z. z. o psychologickej činnosti a Slovenskej komore psychológov v znení zákona č. 578/2004 Z. z. a zákona č. 360/2024 Z. z.
 
-Ustanovenie § 46 zrušuje predchádzajúci zákon Národnej rady Slovenskej republiky č. 199/1994 Z. z. o psychologickej činnosti a Slovenskej komore psychológov v znení zákonov č. 578/2004 Z. z. a č. 360/2024 Z. z. Novou úpravou sa tak nahrádza celý doterajší právny rámec psychologickej činnosti. Na rozpracované konania o zápise do registra sa vzťahuje prechodné ustanovenie § 44 ods. 1.
+Ustanovenie § 46 zrušuje predchádzajúci zákon Národnej rady Slovenskej republiky č. 199/1994 Z. z. o psychologickej činnosti a Slovenskej komore psychológov v znení zákonov č. 578/2004 Z. z. a č. 360/2024 Z. z. Novou úpravou sa tak nahrádza celý doterajší právny rámec psychologickej činnosti. Na rozpracované konania o zápise do registra sa vzťahuje prechodné ustanovenie § 44 ods. 1. Zrušenie doterajšieho zákona je spojené aj s presunom časti úpravy z predpisu o stavovských organizáciách v zdravotníctve do tohto zákona (čl. IV body 4 až 10), takže registrácia a licencovanie psychológov mimo zdravotníctva sa od 1. októbra 2025 riadia výlučne komentovaným zákonom. Pri posudzovaní skutočností, ktoré nastali pred týmto dňom, bude potrebné vychádzať zo zrušeného zákona, pokiaľ prechodné ustanovenia neurčujú inak.
 
 ### Čl. II
 
@@ -310,7 +310,7 @@ Príklad: Domov sociálnych služieb, ktorý zamestnáva psychológa na podporu 
 
 > Tento zákon nadobúda účinnosť dňom vyhlásenia okrem čl. I až III, bodov 4 až 10 v čl. IV, čl. V a čl. VI, ktoré nadobúdajú účinnosť 1. októbra 2025.
 
-Článok VII upravuje účinnosť. Zákon prijatý 10. septembra 2025 nadobudol účinnosť dňom vyhlásenia, s výnimkou čl. I až III, bodov 4 až 10 čl. IV, čl. V a čl. VI, ktoré nadobudli účinnosť 1. októbra 2025. Dňom vyhlásenia sa tak stali účinnými len body 1 až 3 čl. IV o záchrannej zdravotnej službe; samotný zákon o psychologickej činnosti (čl. I) je účinný od 1. októbra 2025. Na tento dátum nadväzujú prechodné ustanovenia § 44.
+Článok VII upravuje účinnosť. Zákon prijatý 10. septembra 2025 nadobudol účinnosť dňom vyhlásenia, s výnimkou čl. I až III, bodov 4 až 10 čl. IV, čl. V a čl. VI, ktoré nadobudli účinnosť 1. októbra 2025. Dňom vyhlásenia sa tak stali účinnými len body 1 až 3 čl. IV o záchrannej zdravotnej službe; samotný zákon o psychologickej činnosti (čl. I) je účinný od 1. októbra 2025. Na tento dátum nadväzujú prechodné ustanovenia § 44, ktoré určujú lehoty na registráciu psychológov pôsobiacich podľa osobitných predpisov a na prispôsobenie vnútorných predpisov komory. Rozdelenie účinnosti vysvetľuje, prečo Slov-Lex eviduje k zákonu dve časové verzie; tento komentár vykladá znenie účinné od 1. októbra 2025.
 
 #### Prílohy
 
